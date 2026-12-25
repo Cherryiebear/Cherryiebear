@@ -22,7 +22,7 @@
  
  $\color{085659}{\text{dazai kin..dont judge me ok}}$ <br>
 
- $\color{085659}{\text{im very much a minor ,, 15 }}$ <br>
+ $\color{085659}{\text{im very much a minor ,, 16 }}$ <br>
 
  $\color{085659}{\text{ENFP-T ,, SO4w3}}$ <br>
    </th>
